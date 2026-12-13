@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tes GitHub Pages</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 16px; font-family: system-ui, sans-serif;
+      background: #0d1117; color: #e6edf3;
+    }
+    main {
+      width: 100%; max-width: 420px; padding: 32px; text-align: center;
+      background: #161b22; border: 1px solid #30363d; border-radius: 12px;
+    }
+    button {
+      padding: 12px 24px; font-size: 1rem; cursor: pointer;
+      background: #238636; color: #fff; border: 0; border-radius: 8px;
+    }
+    button:hover { background: #2ea043; }
+    #angka { font-size: 3rem; font-weight: bold; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Halo, GitHub! 👋</h1>
+    <p>Kalau halaman ini tampil, web Anda berhasil berjalan.</p>
+    <div id="angka">0</div>
+    <button id="tombol">Klik saya</button>
+    <p><small>Versi 1</small></p>
+  </main>
+
+  <script>
+    let hitung = 0;
+    document.getElementById('tombol').addEventListener('click', () => {
+      hitung++;
+      document.getElementById('angka').textContent = hitung;
+    });
+  </script>
+</body>
+</html>
